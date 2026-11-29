@@ -1,0 +1,6 @@
+cache/
+hk_cache/
+__pycache__/
+*.pyc
+.vscode/
+Projet-RO/
